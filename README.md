@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="avatars/scenes/05-今天有风.png" width="142" alt="今天有风，小白龙趴在窗边">
+  <a href="https://raw.githubusercontent.com/Andy021110/Little-Dragon/main/avatars/scenes/breezy-day-1254.png"><img src="avatars/scenes/breezy-day-1254.png" width="180" alt="今天有风，点击查看 1254 × 1254 高清原图"></a>
   <h1>小白龙今天也很乖</h1>
   <p>一只特别爱帮忙的小白龙，和一颗只想得到简单答案的小蓝团子。</p>
   <p><a href="https://github.com/Andy021110/Little-Dragon/releases/download/v1.0.0/little-dragon-chat.zip"><b>下载 49 款聊天动图</b></a>　·　<a href="avatars/README.md">挑个头像</a>　·　<a href="USAGE.md">使用说明</a></p>
@@ -51,7 +51,7 @@
 </tr>
 </table>
 
-[浏览 9 款静态头像和 20 款动态头像](avatars/README.md)　·　[下载头像包](https://github.com/Andy021110/Little-Dragon/releases/download/v1.0.0/little-dragon-avatars.zip)
+[浏览 9 款静态头像和 20 款动态头像](avatars/README.md)　·　[下载标准头像包](https://github.com/Andy021110/Little-Dragon/releases/download/v1.0.0/little-dragon-avatars.zip)
 
 ---
 

@@ -1,10 +1,10 @@
 # 今天用哪张脸？
 
-[返回主页](../README.md)　·　[下载全部头像](https://github.com/Andy021110/Little-Dragon/releases/download/v1.0.0/little-dragon-avatars.zip)
+[返回主页](../README.md)　·　[下载标准头像包](https://github.com/Andy021110/Little-Dragon/releases/download/v1.0.0/little-dragon-avatars.zip)
 
 ## 窗边与星空
 
-9 张静态头像，800 × 800 像素。
+9 张静态头像，800 × 800 像素。喜欢窗边的那一张？另有[《今天有风》高清原图（1254 × 1254）](https://raw.githubusercontent.com/Andy021110/Little-Dragon/main/avatars/scenes/breezy-day-1254.png)，可单独保存。
 
 <table align="center">
 <tr>
